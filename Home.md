@@ -4,6 +4,6 @@
 
 ## Bailey Freund's Journals
 
-## James Corey's Journals
+## James Cory's Journals
 
 ## Jeffery Kawaski's Journals
