@@ -4,9 +4,9 @@
 ### 01/12/2018 (~15 minutes)
 Fort from the original Family Hub page and edit my wiki page. Message Professor Roberts about the lack of github access. Gain access to github via Bailey's invite. 
 ## Bailey Freund's Journals
-###1/11/18 (15 minutes)
+### 1/11/18 (15 minutes)
 Created project repo. 
-###1/12/18 (1 hr)
+### 1/12/18 (1 hr)
 Watched video on Flutter/Firebase. Chatted with team about features we'd like to see in the app.
 ## James Cory's Journals
 1/12/2018
