@@ -8,6 +8,8 @@ Fort from the original Family Hub page and edit my wiki page. Message Professor 
 Created project repo. 
 ### 1/12/18 (1 hr)
 Watched video on Flutter/Firebase. Chatted with team about features we'd like to see in the app.
+### 1/14/18 (10 minutes)
+Worked on getting Jeff an invite to collaborate on the project.
 ## James Cory's Journals
 1/12/2018
 12:15-12:30 - 15 minutes
