@@ -10,6 +10,8 @@ Created project repo.
 Watched video on Flutter/Firebase. Chatted with team about features we'd like to see in the app.
 ### 1/14/18 (10 minutes)
 Worked on getting Jeff an invite to collaborate on the project.
+### 1/14/18 (15 minutes)
+Set up firebase app. Invited all members of team to be owners of app.
 ## James Cory's Journals
 1/12/2018
 12:15-12:30 - 15 minutes
