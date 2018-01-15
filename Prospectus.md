@@ -33,11 +33,18 @@ Family hub aims to be the one stop shop for all online family interactions - and
 * Dart/Flutter will be used for front-end app programming.
 # Relevant Ethical Principals
 **1.2 Avoid harm to others.**:
+
 **1.6 Give proper credit for intellectual property.**:
+
 **1.7 Respect the privacy of others.**:
+
 **1.8 Honor confidentiality.**:
+
 **2.3 Know and respect existing laws pertaining to professional work.**:
+
 **2.5 Give comprehensive and thorough evaluations of computer systems and their impacts, including analysis of possible risks.**:
+
 **2.6 Honor contracts, agreements, and assigned responsibilities.**:
+
 **2.8 Access computing and communication resources only when authorized to do so.**:
 # @TODO someone on the team please fill this section out
