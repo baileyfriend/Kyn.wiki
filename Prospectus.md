@@ -1,10 +1,10 @@
 # Team Description
 ## Summary of Technical Strengths
-### Bailey Freund: Bailey is a Computer Science major with a minor in Biology. He currently works as a Data Analyst intern at OST. His work has primarily been on the back end, setting up critical infrastructure for the Herman Miller LiveOS project. Previously, Bailey developed a binary classifier which classified facial photos into male/female. He has also designed and implemented a note taking Android application. Bailey's programming strengths include: Object Oriented programming, Android development, using Python to write functional scripts, using nodeJS to write back-end code, back-end infrastructure design, and PowerBI.  
+**Bailey Freund**: Bailey is a Computer Science major with a minor in Biology. He currently works as a Data Analyst intern at OST. His work has primarily been on the back end, setting up critical infrastructure for the Herman Miller LiveOS project. Previously, Bailey developed a binary classifier which classified facial photos into male/female. He has also designed and implemented a note taking Android application. Bailey's programming strengths include: Object Oriented programming, Android development, using Python to write functional scripts, using nodeJS to write back-end code, back-end infrastructure design, and PowerBI.  
 # REST OF TEAM - PUT YOUR SUMMARIES HERE
 
 ## Anticipated Growth Areas
-### Bailey Freund: I have never used Firebase or Google cloud platform (the back-end of choice for this project), nor have I written Dart code using Flutter. My background in UI and app development is quite limited, having only ever designed one Android app in the past. I look forward to gaining experience working with a new cloud platform, and developing a beautiful app using Dart and Flutter throughout the duration of this project.
+**Bailey Freund**: I have never used Firebase or Google cloud platform (the back-end of choice for this project), nor have I written Dart code using Flutter. My background in UI and app development is quite limited, having only ever designed one Android app in the past. I look forward to gaining experience working with a new cloud platform, and developing a beautiful app using Dart and Flutter throughout the duration of this project.
 # PUT ANTICIPATED GROWTH AREAS HERE
 
 # Project Description
