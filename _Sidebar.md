@@ -4,3 +4,6 @@ Journals
 - [[Amanda Malaric's Journal]]
 - [[James Cory's Journal]]
 - [[Bailey Freund's Journal]]
+
+Deliverables
+=====================
