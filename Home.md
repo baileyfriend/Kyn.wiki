@@ -17,4 +17,8 @@ Set up firebase app. Invited all members of team to be owners of app.
 12:15-12:30 - 15 minutes
 Attempted to figure out why I could not access the wiki page for Family Hub, this problem has clearly been resolved. This was needed so that I could begin this journal that will keep track of tasks and time related to those tasks.
 
-## Jeffery Kawaski's Journals
+## Jeff Kawaski's Journals
+### 1/12/18 (15 min.)
+Became familiar with Slack channel, group conversation, and Family Hub concept.
+### 1/13/18 (1 hr)
+Watched video on Flutter & Firebase. Briefly researched Flutter's capabilities.
