@@ -6,6 +6,8 @@
 
 **Amanda Malaric**: Amanda is a Computer Science major with a Computer Engineering minor, who currently works at a wireless charging company called PowerSphyr for 2 years. She has had a wide variety of on the job experience with embedded C. Other work experience includes a python application for wireless power transfer unit log information, a battery simulation program in Visual studio with added functionality for charge rate in c#, and is currently working on reprogramming a Radiative Emission Machine to map the wireless power transfer units coil functionality. Going to Grand Valley as also opened her mind to C++, Java, and SQL. Her strengths lie in her C and C++ programming languages.
 
+**Jeff Kawaski**: Jeff is a Computer Science undergrad student and has interest in pursuing a postgraduate degree in the field of Human Resources. Java and C were Jeff's introductory languages to development but is most comfortable with Python due to some projects completed over the summer. Jeff is also familiar with the front-end technologies HTML5, CSS3, JavaScript, and the Bootstrap framework from website development during his personal time. He has some Android development experience and has interest in UI design.
+
 # REST OF TEAM - PUT YOUR SUMMARIES HERE
 
 ## Anticipated Growth Areas
@@ -14,6 +16,8 @@
 **James Cory**: I am new to pretty much everything about this project. I have never done mobile development, nor have I ever used Firebase or Flutter. Thanks to an elective I have a little experience with UX design, but even that will probably need some work. This project is going to force me to have to broaden my horizons.
 
 **Amanda Malaric**: I am new to a lot of aspects of the project. I have taken a class in UX and am excited to use that when developing a prototype for the mobile application. Firebase and Flutter are very new to me, but nonetheless, I look forward to learning them. 
+
+**Jeff Kawaski**: I have minimal formal application development experience. By this, I mean that past projects have always been a bit disorganized and have never followed any sort of development method template; I would like to better these techniques. Also, I have not used Git as much as I would have liked-- this is something else I would like to improve upon. I would like to produce a “more advanced” Android application than what I have in the past-- learning and exercising Flutter & Firebase technologies will be a great way to fill this void.
 
 # PUT ANTICIPATED GROWTH AREAS HERE
 
