@@ -8,8 +8,6 @@
 
 **Jeff Kawaski**: Jeff is a Computer Science undergrad student and has interest in pursuing a postgraduate degree in the field of Human Resources. Java and C were Jeff's introductory languages to development but is most comfortable with Python due to some projects completed over the summer. Jeff is also familiar with the front-end technologies HTML5, CSS3, JavaScript, and the Bootstrap framework from website development during his personal time. He has brief Android development experience and has interest in UI design.
 
-# REST OF TEAM - PUT YOUR SUMMARIES HERE
-
 ## Anticipated Growth Areas
 **Bailey Freund**: I have never used Firebase or Google cloud platform (the back-end of choice for this project), nor have I written Dart code using Flutter. My background in UI and app development is quite limited, having only ever designed one Android app in the past. I look forward to gaining experience working with a new cloud platform, and developing a beautiful app using Dart and Flutter throughout the duration of this project.
 
@@ -18,8 +16,6 @@
 **Amanda Malaric**: I am new to a lot of aspects of the project. I have taken a class in UX and am excited to use that when developing a prototype for the mobile application. Firebase and Flutter are very new to me, but nonetheless, I look forward to learning them. 
 
 **Jeff Kawaski**: I have minimal formal application development experience. By this, I mean that past projects have always been a bit disorganized and have never followed any sort of development method template; I would like to better these techniques. Also, I have not used Git as much as I would have liked-- this is something else I would like to improve upon. I would like to produce a “more advanced” Android application than what I have in the past-- learning and exercising Flutter & Firebase technologies will be a great way to fill this void.
-
-# PUT ANTICIPATED GROWTH AREAS HERE
 
 # Project Description
 ## Background
