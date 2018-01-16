@@ -53,4 +53,3 @@ Family hub aims to be the one stop shop for all online family interactions - and
 **2.6 Honor contracts, agreements, and assigned responsibilities.**:
 
 **2.8 Access computing and communication resources only when authorized to do so.**:
-# @TODO someone on the team please fill this section out
