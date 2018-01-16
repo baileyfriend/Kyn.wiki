@@ -3,12 +3,18 @@
 **Bailey Freund**: Bailey is a Computer Science major with a minor in Biology. He currently works as a Data Analyst intern at OST. His work has primarily been on the back end, setting up critical infrastructure for the Herman Miller LiveOS project. Previously, Bailey developed a binary classifier which classified facial photos into male/female. He has also designed and implemented a note taking Android application. Bailey's programming strengths include: Object Oriented programming, Android development, using Python to write functional scripts, using nodeJS to write back-end code, back-end infrastructure design, and PowerBI.
 
 **James Cory**: James is a Computer Science major, who works as an independent consultant for Productive Solutions International. Most of his programming experience is from working on the back end of various projects and working on a couple embedded systems. James' programming experience is in: Java, C, SQL, Python, and a small amount of Visual Basic and C++.  
+
+**Amanda Malaric**: Amanda is a Computer Science major with a Computer Engineering minor, who currently works at a wireless charging company called PowerSphyr for 2 years. She has had a wide variety of on the job experience with embedded C. Other work experience includes a python application for wireless power transfer unit log information, a battery simulation program in Visual studio with added functionality for charge rate in c#, and is currently working on reprogramming a Radiative Emission Machine to map the wireless power transfer units coil functionality. Going to Grand Valley as also opened her mind to C++, Java, and SQL. Her strengths lie in her C and C++ programming languages.
+
 # REST OF TEAM - PUT YOUR SUMMARIES HERE
 
 ## Anticipated Growth Areas
 **Bailey Freund**: I have never used Firebase or Google cloud platform (the back-end of choice for this project), nor have I written Dart code using Flutter. My background in UI and app development is quite limited, having only ever designed one Android app in the past. I look forward to gaining experience working with a new cloud platform, and developing a beautiful app using Dart and Flutter throughout the duration of this project.
 
 **James Cory**: I am new to pretty much everything about this project. I have never done mobile development, nor have I ever used Firebase or Flutter. Thanks to an elective I have a little experience with UX design, but even that will probably need some work. This project is going to force me to have to broaden my horizons.
+
+**Amanda Malaric**: I am new to a lot of aspects of the project. I have taken a class in UX and am excited to use that when developing a prototype for the mobile application. Firebase and Flutter are very new to me, but nonetheless, I look forward to learning them. 
+
 # PUT ANTICIPATED GROWTH AREAS HERE
 
 # Project Description
