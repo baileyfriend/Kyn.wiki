@@ -1,0 +1,8 @@
+### 1/11/18 (15 minutes)
+Created project repo. 
+### 1/12/18 (1 hr)
+Watched video on Flutter/Firebase. Chatted with team about features we'd like to see in the app.
+### 1/14/18 (10 minutes)
+Worked on getting Jeff an invite to collaborate on the project.
+### 1/14/18 (15 minutes)
+Set up firebase app. Invited all members of team to be owners of app.
