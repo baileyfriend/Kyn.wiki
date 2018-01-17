@@ -6,3 +6,5 @@ Watched video on Flutter/Firebase. Chatted with team about features we'd like to
 Worked on getting Jeff an invite to collaborate on the project.
 ### 1/14/18 (15 minutes)
 Set up firebase app. Invited all members of team to be owners of app.
+### 1/15/18 (1 hour)
+Wrote parts of prospectus. Created backlog and put estimates on each task.
