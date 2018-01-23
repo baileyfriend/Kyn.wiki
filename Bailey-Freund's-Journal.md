@@ -8,3 +8,7 @@ Worked on getting Jeff an invite to collaborate on the project.
 Set up firebase app. Invited all members of team to be owners of app.
 ### 1/15/18 (1 hour)
 Wrote parts of prospectus. Created backlog and put estimates on each task.
+### 1/22/18 (2 hours)
+Set up flutter development environment.
+### 1/23/18 (30 minutes)
+Wrote and deployed a hello world flutter app and deployed to iOS. Still working on getting Android deployed.
