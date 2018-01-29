@@ -3,3 +3,8 @@ Fort from the original Family Hub page and edit my wiki page. Message Professor 
 
 ### 01/15/2018 (~5 minutes)
 Fill out Prospectus.
+
+### 01/24/2018 (~1 hour)
+First meeting in person to talk about concepts and ideas as a group.
+
+Total Hours: 1.20
