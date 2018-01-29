@@ -1,3 +1,10 @@
 1/12/2018
-12:15-12:30 - 15 minutes
+12:15-12:30 - 15 minutes 
 Attempted to figure out why I could not access the wiki page for Family Hub, this problem has clearly been resolved. This was needed so that I could begin this journal that will keep track of tasks and time related to those tasks.
+1/24/2018 - 1 hour
+12:00-1:00
+Group meeting to discuss the database layout and additional features.
+1/29/2018
+7:00-
+?
+Total time 1.25 hours
