@@ -33,7 +33,7 @@ The frameworks, libraries, and API’s that will be used are:
 Our repository will be organized using three branches; development, testing, and production. Each person opens up there own branch from development when adding a new part. That branch gets approved for testing and then we test it out on a select group of people. Production is self explanatory. 
 ***
 
-# Preliminary Database Structor
+# Preliminary Database Structure
 _Family (familyId, name, familyMembers)_
 The Family table has attributes about the family such as family name and a list of the family members. 
 
