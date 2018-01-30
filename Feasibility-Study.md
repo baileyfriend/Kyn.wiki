@@ -59,6 +59,8 @@ Google Firestore will be used for any and all database needs.
 
 # System Organization
 The system is a mobile app (iOS and Android) which communicates with a cloud back-end serviced by the Google Cloud Platform.
+
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/dAxnOm/Screen_Shot_2018_01_29_at_9_05_00_PM.png" alt="Screen_Shot_2018_01_29_at_9_05_00_PM" border="0"></a><br />
 ***
 
 # Development
@@ -111,7 +113,6 @@ Division of tasks will occur as tasks continue to become available. Each team me
 # Work Policies
 The source code repository will be a shared resource. Each user will create their own branch when working on a new issue/story/task. Upon completing the branch, he or she will resolve all merge conflicts and submit a Pull Request with all other team members as reviewers. Upon accepting and merging the change into the dev branch.
 After the pull request is merged, the team will download the app to their phone which we will use to plan all team meetings. This will be a first level testing. After the changes are verified to work (or fixed) they will be merged into the ‘test’ branch which will be deployed to our group of testing users. After the changes are verified to be function. After this is verified to work, the changes will be merged into the ‘prd’ branch which will be pushed to the Play Store and the App Store. 
-
 
 
 
