@@ -53,5 +53,5 @@ _Calendar(timeStamp, details, assignedParent, assignedChild)_
 The Calendar table has the date and time within the timeStamp, details about the event, the parent assigned and child assigned to said event.
 
 Resources(name, phoneNumber, address, url, location, type)
-This table would list resources for family members and/or caretakers to use if needed. It would list the name of the resource, the phoneNumber, address, url, location, and type of the resource (if applicable).
+>>This table would list resources for family members and/or caretakers to use if needed. It would list the name of the resource, the phoneNumber, address, url, location, and type of the resource (if applicable).
 ***
