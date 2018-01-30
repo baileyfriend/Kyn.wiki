@@ -4,6 +4,7 @@
 
 #####  Amanda Malaric, Bailey Freund, James Corey, and Jeffery Kawasaki
 # Overview
+Kyn is a family oriented, mobile platform designed to facilitate in the communication between members of an extended family. Kyn will house a shared calendar feature that will integrate the calendars of all of the associated family members and will generate notifications if the children are assigned to an event but there is no caretaker assigned to retrieve the child. We will provide an in house messaging application complete with a chatbot that will extract relevant information from messages to ease communication processes.
 
 ***
 # Languages
@@ -31,3 +32,28 @@ The frameworks, libraries, and API’s that will be used are:
   * Google Calendar API to find and view public calendar events. If you're authorized, you can also access and modify private calendars and events on those calendars.
 * Android and iOS SDK and API (if native is necessary)
 
+# Code Repository Organization
+Our repository will be organized using three branches; development, testing, and production. Each person opens up there own branch from development when adding a new part. That branch gets approved for testing and then we test it out on a select group of people. Production is self explanatory. 
+
+***
+# Preliminary Database Structor
+_Family (familyId, name, familyMembers)_
+The Family table has attributes about the family such as family name and a list of the family members. 
+
+_familyMembers(profileId, name, role, DOB, age(calculated) )_
+Each family member will have an entry in the familyMembers table which will list information about the familyMember. Each family member will have permissions and a profile attached to them.
+
+_Permissions(profileId, role, sendCash, addRemoveMembers)_
+The permissions table specifies the role of the person (parent, child, caretaker), allows that person to send cash to another person, and the ability to remove members from the family profile.
+
+_Profile(profileId, allergies, medCondition, medication, bedTime, emergencyNotification)_
+The Profile table will be a subtable of family member. Each family member will have a profile which will list important information for the family member.
+
+_Medication(time, instructions, dose)_
+The Medication table has the medications a member of the family may be taking. This table covers the time at which the medication should be administered, the instructions for administration, and the dose.
+
+_Calendar(timeStamp, details, assignedParent, assignedChild)_
+The Calendar table has the date and time within the timeStamp, details about the event, the parent assigned and child assigned to said event.
+
+_Resources(name, phoneNumber, address, url, location, type)_
+This table would list resources for family members and/or caretakers to use if needed. It would list the name of the resource, the phoneNumber, address, url, location, and type of the resource (if applicable).
