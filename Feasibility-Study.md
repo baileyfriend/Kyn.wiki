@@ -65,8 +65,8 @@ The system is a mobile app (iOS and Android) which communicates with a cloud bac
 ***
 
 # Development
-
-
+Each team member will be working primarily remotely except when we meet as a group. When we meet as a group we will meet in the computer architecture lab or elsewhere as decided by the team prior to meeting. 
+We will be using IntelliJ for Flutter development, XCode for iOS, Android Studio, MacOS, and Windows to develop the application. 
 ***
 
 # Non-Trivial Requirements 
