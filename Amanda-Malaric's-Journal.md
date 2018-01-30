@@ -7,4 +7,7 @@ Fill out Prospectus.
 ### 01/24/2018 (~1 hour)
 First meeting in person to talk about concepts and ideas as a group.
 
+### 01/29/2018 ( hour)
+Working on the Feasibility Study.
+
 Total Hours: 1.20
