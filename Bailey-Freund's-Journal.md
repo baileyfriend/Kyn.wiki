@@ -13,4 +13,6 @@ Set up flutter development environment.
 ### 1/23/18 (30 minutes)
 Wrote and deployed a hello world flutter app and deployed to iOS. Still working on getting Android deployed.
 ### 1/24/18 (3.5 hours)
-Met with team and discussed plans for app. Worked through Flutter tutorials and created interactive example app. 
+Met with team and discussed plans for app. Worked through Flutter tutorials and created interactive example app.
+### 1/30/18 (3 hours)
+Completed feasibility study and began working on google authentication with Firebase. 
