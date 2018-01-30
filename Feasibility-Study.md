@@ -35,11 +35,9 @@ Our repository will be organized using three branches; development, testing, and
 
 # Preliminary Database Structure
 _Family (familyId, name, familyMembers)_
-
 The Family table has attributes about the family such as family name and a list of the family members. 
 
 _familyMembers(profileId, name, role, DOB, age(calculated) )_
-
 Each family member will have an entry in the familyMembers table which will list information about the familyMember. Each family member will have permissions and a profile attached to them.
 
 _Permissions(profileId, role, sendCash, addRemoveMembers)_
