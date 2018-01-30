@@ -61,6 +61,12 @@ Google Firestore will be used for any and all database needs.
 
 
 ***
+
+# Development
+
+
+***
+
 # Non-Trivial Requirements 
 The big non-trivial requirement will be interfacing with other applications to import features such as the calendar, messaging platforms, and a payment applications.
 
@@ -68,3 +74,47 @@ The big non-trivial requirement will be interfacing with other applications to i
 <a href="https://ibb.co/figxOm"><img src="https://image.ibb.co/dJoNpR/Home.png" alt="Home" border="0"></a>
 <a href="https://ibb.co/cnDBim"><img src="https://image.ibb.co/dSXhpR/messaging.png" alt="messaging" border="0"></a>
 <a href="https://ibb.co/kfSAb6"><img src="https://image.ibb.co/hiz1im/RealHome.png" alt="RealHome" border="0"></a>
+***
+
+# Division of Labor
+Division of tasks will occur as tasks continue to become available. Each team member will attempt to build pieces of the app as we get to them. Each team member is willing to work on every part of the app. 
+* Bailey has experience in back end design and cloud architecture design, so he can perform that work.
+* Amanda has an interest in working in the cloud.
+* Jeff is interested in working on front end design and implementation.
+* James would like to work on all parts of the app. 
+***
+
+# Sprint's
+## Sprint 1
+* Create basic database
+* Create basic front end to interface with rudimentary backend
+* Calendar interfacing
+  * Include multiple user scheduling
+  * Notifications for items with no assigned caretaker
+* UX design
+  * Create early prototypes
+  * User testing 
+  * Revise prototypes based on user feedback
+
+## Sprint 2
+* Messaging interface
+* UX design
+  * High fidelity prototypes
+  * User testing part 2
+  * Make revisions
+
+## Sprint 3
+* Chatbot to pull important information out of the messenger
+* UX design
+  * More user testing with current production of application
+***
+
+# Work Policies
+The source code repository will be a shared resource. Each user will create their own branch when working on a new issue/story/task. Upon completing the branch, he or she will resolve all merge conflicts and submit a Pull Request with all other team members as reviewers. Upon accepting and merging the change into the dev branch.
+After the pull request is merged, the team will download the app to their phone which we will use to plan all team meetings. This will be a first level testing. After the changes are verified to work (or fixed) they will be merged into the ‘test’ branch which will be deployed to our group of testing users. After the changes are verified to be function. After this is verified to work, the changes will be merged into the ‘prd’ branch which will be pushed to the Play Store and the App Store. 
+
+
+
+
+
+
