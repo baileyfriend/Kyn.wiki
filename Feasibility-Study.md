@@ -1,2 +1,5 @@
 # Kyn Team
-## Amanda Malaric, Bailey Freund, James Corey, and Jeffery Kawaski
+
+***
+
+#####  Amanda Malaric, Bailey Freund, James Corey, and Jeffery Kawaski
