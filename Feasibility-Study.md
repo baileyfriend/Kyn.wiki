@@ -46,12 +46,11 @@ The permissions table specifies the role of the person (parent, child, caretaker
 _Profile(profileId, allergies, medCondition, medication, bedTime, emergencyNotification)_
 The Profile table will be a subtable of family member. Each family member will have a profile which will list important information for the family member.
 
-_Medication(time, instructions, dose)
-The Medication table has the medications a member of the family may be taking. This table covers the time at which the medication should be administered, the instructions for administration, and the dose.
+_Medication(time, instructions, dose)_The Medication table has the medications a member of the family may be taking. This table covers the time at which the medication should be administered, the instructions for administration, and the dose.
 
-_Calendar(timeStamp, details, assignedParent, assignedChild)
+_Calendar(timeStamp, details, assignedParent, assignedChild)_
 The Calendar table has the date and time within the timeStamp, details about the event, the parent assigned and child assigned to said event.
 
-_Resources(name, phoneNumber, address, url, location, type)
+_Resources(name, phoneNumber, address, url, location, type)_
 This table would list resources for family members and/or caretakers to use if needed. It would list the name of the resource, the phoneNumber, address, url, location, and type of the resource (if applicable).
 ***
