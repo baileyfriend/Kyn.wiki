@@ -64,4 +64,7 @@ Google Firestore will be used for any and all database needs.
 # Non-Trivial Requirements 
 The big non-trivial requirement will be interfacing with other applications to import features such as the calendar, messaging platforms, and a payment applications.
 
-![](https://ibb.co/g3JxpR)
+<a href="https://ibb.co/g3JxpR"><img src="https://image.ibb.co/iVuFb6/calendar.png" alt="calendar" border="0"></a>
+<a href="https://ibb.co/figxOm"><img src="https://image.ibb.co/dJoNpR/Home.png" alt="Home" border="0"></a>
+<a href="https://ibb.co/cnDBim"><img src="https://image.ibb.co/dSXhpR/messaging.png" alt="messaging" border="0"></a>
+<a href="https://ibb.co/kfSAb6"><img src="https://image.ibb.co/hiz1im/RealHome.png" alt="RealHome" border="0"></a>
