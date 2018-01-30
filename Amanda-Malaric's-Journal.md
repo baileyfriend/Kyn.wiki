@@ -7,7 +7,10 @@ Fill out Prospectus.
 ### 01/24/2018 (~1 hour)
 First meeting in person to talk about concepts and ideas as a group.
 
-### 01/29/2018 (2.3 hour)
+### 01/29/2018 (1 hour)
+Get Flutter and Dark to work in intellij, also using command line "flutter doctor" to install any dependencies needed to run Flutter.
+
+### 01/29/2018 (2.5 hour)
 Working on the Feasibility Study.
 
-Total Hours: 3.5
+Total Hours: 4.7
