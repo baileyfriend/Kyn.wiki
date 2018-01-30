@@ -34,6 +34,7 @@ Our repository will be organized using three branches; development, testing, and
 ***
 
 # Preliminary Database Structure
+Google Firestore will be used for any and all database needs.
 >Family (familyId, name, familyMembers)
 >>The Family table has attributes about the family such as family name and a list of the family members. 
 
@@ -55,3 +56,12 @@ Our repository will be organized using three branches; development, testing, and
 >Resources(name, phoneNumber, address, url, location, type)
 >>This table would list resources for family members and/or caretakers to use if needed. It would list the name of the resource, the phoneNumber, address, url, location, and type of the resource (if applicable).
 ***
+
+# System Organization
+
+
+***
+# Non-Trivial Requirements 
+The big non-trivial requirement will be interfacing with other applications to import features such as the calendar, messaging platforms, and a payment applications.
+
+![](https://ibb.co/g3JxpR)
