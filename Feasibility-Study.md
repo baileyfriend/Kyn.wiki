@@ -27,7 +27,7 @@ The frameworks, libraries, and API’s that will be used are:
   * Event triggering (emergency button pressed and more)
   * Lets you build and host applications and websites, store data, and analyze data on Google's scalable infrastructure.
 * Google API
- * Calendar 
- * Google Calendar API to find and view public calendar events. If you're authorized, you can also access and modify private calendars and events on those calendars.
+  * Calendar 
+  * Google Calendar API to find and view public calendar events. If you're authorized, you can also access and modify private calendars and events on those calendars.
 * Android and iOS SDK and API (if native is necessary)
 
