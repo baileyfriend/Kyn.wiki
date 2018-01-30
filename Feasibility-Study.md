@@ -34,24 +34,24 @@ Our repository will be organized using three branches; development, testing, and
 ***
 
 # Preliminary Database Structure
-_Family (familyId, name, familyMembers)_
-The Family table has attributes about the family such as family name and a list of the family members. 
+>Family (familyId, name, familyMembers)
+>>The Family table has attributes about the family such as family name and a list of the family members. 
 
-_familyMembers(profileId, name, role, DOB, age(calculated) )_
-Each family member will have an entry in the familyMembers table which will list information about the familyMember. Each family member will have permissions and a profile attached to them.
+>familyMembers(profileId, name, role, DOB, age(calculated) )
+>>Each family member will have an entry in the familyMembers table which will list information about the familyMember. Each family member will have permissions and a profile attached to them.
 
-_Permissions(profileId, role, sendCash, addRemoveMembers)_
-The permissions table specifies the role of the person (parent, child, caretaker), allows that person to send cash to another person, and the ability to remove members from the family profile.
+>Permissions(profileId, role, sendCash, addRemoveMembers)
+>>The permissions table specifies the role of the person (parent, child, caretaker), allows that person to send cash to another person, and the ability to remove members from the family profile.
 
-_Profile(profileId, allergies, medCondition, medication, bedTime, emergencyNotification)_
-The Profile table will be a subtable of family member. Each family member will have a profile which will list important information for the family member.
+>Profile(profileId, allergies, medCondition, medication, bedTime, emergencyNotification)
+>>The Profile table will be a subtable of family member. Each family member will have a profile which will list important information for the family member.
 
-_Medication(time, instructions, dose)_
-The Medication table has the medications a member of the family may be taking. This table covers the time at which the medication should be administered, the instructions for administration, and the dose.
+>Medication(time, instructions, dose)
+>>The Medication table has the medications a member of the family may be taking. This table covers the time at which the medication should be administered, the instructions for administration, and the dose.
 
-_Calendar(timeStamp, details, assignedParent, assignedChild)_
-The Calendar table has the date and time within the timeStamp, details about the event, the parent assigned and child assigned to said event.
+>Calendar(timeStamp, details, assignedParent, assignedChild)
+>>The Calendar table has the date and time within the timeStamp, details about the event, the parent assigned and child assigned to said event.
 
-Resources(name, phoneNumber, address, url, location, type)
+>Resources(name, phoneNumber, address, url, location, type)
 >>This table would list resources for family members and/or caretakers to use if needed. It would list the name of the resource, the phoneNumber, address, url, location, and type of the resource (if applicable).
 ***
