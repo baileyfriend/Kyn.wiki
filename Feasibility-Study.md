@@ -1,5 +1,4 @@
 # Kyn Team
-
 ***
 
 #####  Amanda Malaric, Bailey Freund, James Corey, and Jeffery Kawasaki
@@ -8,14 +7,11 @@ Kyn is a family oriented, mobile platform designed to facilitate in the communic
 
 ***
 # Languages
-
+The languages we will be using are Dart, Flutter, and Nodejs for app construction on iOS and Android. Flutter is a new mobile app construction SDK. Dart is an application language heavily used by Google for large apps. Nodejs will be implemented for cloud functions and is a cross-platform JavaScript run-time environment for executing JavaScript code server-side. 
 ***
 
-The languages we will be using are Dart, Flutter, and Nodejs for app construction on iOS and Android. Flutter is a new mobile app construction SDK. Dart is an application language heavily used by Google for large apps. Nodejs will be implemented for cloud functions and is a cross-platform JavaScript run-time environment for executing JavaScript code server-side. 
 
 # Frameworks, Libraries, and API's
-
-***
 The frameworks, libraries, and API’s that will be used are:
 * Flutter SDK
 * Cloud Firestore API
@@ -31,11 +27,12 @@ The frameworks, libraries, and API’s that will be used are:
   * Calendar 
   * Google Calendar API to find and view public calendar events. If you're authorized, you can also access and modify private calendars and events on those calendars.
 * Android and iOS SDK and API (if native is necessary)
+***
 
 # Code Repository Organization
 Our repository will be organized using three branches; development, testing, and production. Each person opens up there own branch from development when adding a new part. That branch gets approved for testing and then we test it out on a select group of people. Production is self explanatory. 
-
 ***
+
 # Preliminary Database Structor
 _Family (familyId, name, familyMembers)_
 The Family table has attributes about the family such as family name and a list of the family members. 
@@ -57,3 +54,4 @@ The Calendar table has the date and time within the timeStamp, details about the
 
 _Resources(name, phoneNumber, address, url, location, type)_
 This table would list resources for family members and/or caretakers to use if needed. It would list the name of the resource, the phoneNumber, address, url, location, and type of the resource (if applicable).
+***
