@@ -16,3 +16,5 @@ Wrote and deployed a hello world flutter app and deployed to iOS. Still working 
 Met with team and discussed plans for app. Worked through Flutter tutorials and created interactive example app.
 ### 1/30/18 (3 hours)
 Completed feasibility study and began working on google authentication with Firebase. 
+### 1/31/18 (3 hours) 
+Troubleshot issues with Flutter and set up basic Google sign in.
