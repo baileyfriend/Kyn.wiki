@@ -18,3 +18,6 @@ Met with team and discussed plans for app. Worked through Flutter tutorials and 
 Completed feasibility study and began working on google authentication with Firebase. 
 ### 1/31/18 (3 hours) 
 Troubleshot issues with Flutter and set up basic Google sign in.
+
+
+### Total time: 14.66 Hours
