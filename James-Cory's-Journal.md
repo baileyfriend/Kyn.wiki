@@ -19,7 +19,8 @@ Work on the Feasibility study deliverable, worked on the login process.
 **2/4/2018**
 
 **4:00-7:00pm -3 hours**
-**10:00-11:00pm**-1 hour
+
+**10:00-11:00pm -1 hour**
 
 Attempting to work on the front end, most of the time was spent trying to fix Android Studio not recognising my phone as a connected device anymore.
 
