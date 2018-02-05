@@ -27,9 +27,11 @@ Attempting to work on the front end, most of the time was spent trying to fix An
 **2/5/2018**
 
 **11:15- 12:00 - .75 hours**
+
 Fixed Android Studio
 
-**12:00- ? -  hours**
-Front end development
+**12:00- 1:45pm -  1.75 hours**:
 
-**Total time 8.5 hours**
+Front end development, trying to interface with the Firebase back end. More work is needed on this.
+
+**Total time 10.25 hours**
