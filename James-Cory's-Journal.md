@@ -26,8 +26,10 @@ Attempting to work on the front end, most of the time was spent trying to fix An
 
 **2/5/2018**
 
-**11:15- ? - hours**
+**11:15- 12:00 - .75 hours**
+Fixed Android Studio
 
-Working on fixing android studio then ?
+**12:00- ? -  hours**
+Front end development
 
-**Total time 7.75 hours**
+**Total time 8.5 hours**
