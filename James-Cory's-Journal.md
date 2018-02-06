@@ -38,4 +38,4 @@ Front end development, trying to interface with the Firebase back end.
 
 Fixed Google authentication, worked on interfacing google authentication with Firebase Auhentication
 
-**Total time 10.25 hours**
+**Total time 13.25 hours**
