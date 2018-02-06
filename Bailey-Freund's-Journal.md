@@ -18,6 +18,7 @@ Met with team and discussed plans for app. Worked through Flutter tutorials and 
 Completed feasibility study and began working on google authentication with Firebase. 
 ### 1/31/18 (3 hours) 
 Troubleshot issues with Flutter and set up basic Google sign in.
+### 2/5/18 (2 hours)
+Worked with Amanda on getting Flutter set up with IntelliJ, XCode, and Android studio. Set up branches and implemented firebase auth - still need to test.
 
-
-### Total time: 14.66 Hours
+### Total time: 16.66 Hours
