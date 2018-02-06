@@ -32,6 +32,10 @@ Fixed Android Studio
 
 **12:00- 1:45pm -  1.75 hours**:
 
-Front end development, trying to interface with the Firebase back end. More work is needed on this.
+Front end development, trying to interface with the Firebase back end.
+
+**5:00-8:00pm- 3 hours**:
+
+Fixed Google authentication, worked on interfacing google authentication with Firebase Auhentication
 
 **Total time 10.25 hours**
