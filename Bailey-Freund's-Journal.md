@@ -22,5 +22,7 @@ Troubleshot issues with Flutter and set up basic Google sign in.
 Worked with Amanda on getting Flutter set up with IntelliJ, XCode, and Android studio. Set up branches and implemented firebase auth - still need to test.
 ### 2/9/18 (1 hour)
 Fixed issue where computer wouldn't recognize phone. Watched a tutorial on how to create routes and navigate through an app. 
+### 2/13/18 (2 hours)
+Worked with Amanda to get app running on iOS. Reviewed and accepted Amanda's PR. Coordinated with team to make sure tasks were assigned and appropriate. Continued working on getting firebase auth to work with the google sign in.
 
-### Total time: 17.66 Hours
+### Total time: 19.66 Hours
