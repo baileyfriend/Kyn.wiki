@@ -14,6 +14,8 @@ Group meeting to discuss the database layout and additional features.
 
 **7:00-9:30 -2.5 hours**
 
+
+
 Work on the Feasibility study deliverable, worked on the login process.
 
 **2/4/2018**
@@ -38,4 +40,15 @@ Front end development, trying to interface with the Firebase back end.
 
 Fixed Google authentication, worked on interfacing google authentication with Firebase Auhentication
 
-**Total time 13.25 hours**
+**2/13/2018**
+
+**9 pm- 10pm - 1 hours**
+
+Figuring out why Google User returns null IDToken
+
+**2/14/2018**
+
+**9 am-  -  hours**
+
+
+**Total time 14.25 hours**
