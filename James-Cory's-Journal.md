@@ -48,7 +48,8 @@ Figuring out why Google User returns null IDToken
 
 **2/14/2018**
 
-**9 am-  -  hours**
+**9 am-  - 9:15, .25 hours**
 
+Figuring out why Google User returns null IDToken
 
-**Total time 14.25 hours**
+**Total time 14.5 hours**
