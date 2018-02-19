@@ -7,7 +7,7 @@ In this report, we describe the intended progress, progress reflection, and prob
 ## Database
 ## Front End
 ## Calendar interfacing
-## multiple user scheduling
+## Multiple user scheduling
 ## Notifications for items with no assigned caretaker
 ## UX design
 ***
@@ -16,7 +16,7 @@ In this report, we describe the intended progress, progress reflection, and prob
 ## Database
 ## Front End
 ## Calendar interfacing
-## multiple user scheduling
+## Multiple user scheduling
 ## Notifications for items with no assigned caretaker
 ## UX design
 ***
