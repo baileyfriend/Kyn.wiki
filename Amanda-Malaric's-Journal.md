@@ -34,5 +34,7 @@ iOS Kyn app of google sign in working on personal cellphone. Worked with Bailey 
 ### 02/13/2018 (1 hour)
 Add to the sprint wiki. Get our deliverables on the page and start adding an introduction. Send out a slack message to the team reminding them about sprint 1 documentation.
 
+### 02/19/2018 (530)
+
 
 # Total: 17 Hours and 50 Minutes
