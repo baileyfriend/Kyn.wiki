@@ -13,4 +13,26 @@ Get Flutter and Dark to work in intellij, also using command line "flutter docto
 ### 01/29/2018 (2.5 hour)
 Working on the Feasibility Study.
 
-Total Hours: 4.7
+### 01/30/2018 (1 hour)
+Watching Flutter tutorial videos posted on slack channel.
+
+### 02/01/2018 (2 Hours)
+Getting firebase working with a random database that I have created. Running on command line does not work. This will need to be revisited. 
+
+### 02/05/2018 (3 hours)
+Meet Bailey on campus to get Flutter on iOS working. 
+
+### 02/07/2018 (1 Hour)
+Getting our sprint 1 created and the presentation on our Wiki. Bother people to start getting the sprint deliverables divided between the team.
+
+### 02/07/2018 (2 Hours)
+Reinstalling Xcode and IntelliJ to get Dart and Flutter working properly with no errors. Errors were due to version and nothing I personally did. That took a while to figure out.
+
+### 02/12/2018 (3 hours)
+iOS Kyn app of google sign in working on personal cellphone. Worked with Bailey on this. Create branch for working flutter and pull request.
+
+### 02/13/2018 (1 hour)
+Add to the sprint wiki. Get our deliverables on the page and start adding an introduction. Send out a slack message to the team reminding them about sprint 1 documentation.
+
+
+# Total Hours: 18
