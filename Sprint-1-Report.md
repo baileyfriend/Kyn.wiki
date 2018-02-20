@@ -78,8 +78,10 @@ Notifications were not added. The notifications were seen as least important in 
 Don't bite off more than you can chew.
 
 ## UX design
-JEFF HERE WITH NEW AND OLD DESIGNS
-check feasibility study to see how I added a picture.
+<a href="https://ibb.co/g3JxpR"><img src="https://image.ibb.co/iVuFb6/calendar.png" alt="calendar" border="0"></a>
+<a href="https://ibb.co/figxOm"><img src="https://image.ibb.co/dJoNpR/Home.png" alt="Home" border="0"></a>
+<a href="https://ibb.co/cnDBim"><img src="https://image.ibb.co/dSXhpR/messaging.png" alt="messaging" border="0"></a>
+<a href="https://ibb.co/kfSAb6"><img src="https://image.ibb.co/hiz1im/RealHome.png" alt="RealHome" border="0"></a>
 
 **accomplished**
 
