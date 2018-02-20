@@ -15,7 +15,7 @@ Jeffery Kawaski (Front-end iOS/android)
 In this report, we describe the intended progress, progress reflection, and problems encountered in Sprint 1 and the projected progress for Spring 2.
 # Intended Progress
 ## Database
-One of the main goals of Sprint 1 was to create a basic database to store our google logins and keep track of user credentials. This would be done using Firebase. 
+One of the main goals of Sprint 1 was to create a basic database to store our google logins and keep track of user credentials. This would be done using Firebase and the Firebase Authentication API.
 
 ## Front End
 The objective for the front end development was to get a log in screen for google login to work on both iOS and android phone simulations and on actual devices.
@@ -35,7 +35,7 @@ Our UX design, which was already partially established, would need pages added f
 
 # Progress Reflection
 ## Database
-The progress for the database was rocky. It seems that the learning curve for firebase was steep and caught many of us up. However, we did manage to get the Google-SignIn working in the end. 
+The progress for the database was rocky. It seems that the learning curve for firebase was steep and caught many of us off guard. However, we did manage to get the Google-SignIn working in the end and authenticated several users. 
 
 **partially accomplished**
 
