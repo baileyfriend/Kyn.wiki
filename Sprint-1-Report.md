@@ -26,6 +26,7 @@ Our UX design, which was already partially established, would need pages added f
 # Progress Reflection
 ## Database
 The progress for the database was rocky. It seems that the learning curve for firebase was steep and caught many of us up. However, we did manage to get the Google-SignIn working in the end. 
+
 **partially accomplished**
 
 ### Lesson Learned
@@ -33,6 +34,7 @@ Read more documentation and see if a database software is for you and then corre
 
 ## Front End
 The progress for the front end development was fairly simple and straight forward. The front end development team had an easy time adding buttons and features for the application.
+
 **partially accomplished**
 
 ### Lesson Learned
@@ -40,6 +42,7 @@ Start more tutorials on how to correctly use the front end tool.
 
 ## Calendar interfacing
 The Calendar interface was not added in this sprint. This is a key part and will be pushed back into the following weeks. There was a lot of time spent on working with firebase that held up this portion of the sprint.
+
 **not accomplished**
 
 ### Lesson Learned
@@ -47,6 +50,7 @@ Start sooner and address a problem faster (like with FireBase).
 
 ## Multiple user scheduling
 Again, because the calendar was not implemented, the scheduling calendar feature could not be added.
+
 **not accomplished**
 
 ### Lesson Learned
@@ -54,6 +58,7 @@ Again, start things sooner and troubleshoot better with FireBase.
 
 ## Notifications
 Notifications were not added. The notifications were seen as least important in this sprint and there was not time to get to them.
+
 **not accomplished**
 
 ### Lesson Learned
@@ -62,6 +67,7 @@ Don't bite off more than you can chew.
 ## UX design
 JEFF HERE WITH NEW AND OLD DESIGNS
 check feasibility study to see how I added a picture.
+
 **accomplished**
 
 ### Lesson Learned
