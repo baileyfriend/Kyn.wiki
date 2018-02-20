@@ -45,7 +45,7 @@ Read more documentation and see if a database software is for you and then corre
 ## Front End
 The progress for the front end development was fairly simple and straight forward. The front end development team had an easy time adding buttons and features for the application.
 
-<a href="https://ibb.co/ehfivx"><img src="https://image.ibb.co/kWck8H/Screen_Shot_2018_02_19_at_9_31_33_PM.png" alt="Screen_Shot_2018_02_19_at_9_31_33_PM" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>how to upload pic</a><br />
+<a href="https://ibb.co/ehfivx"><img src="https://image.ibb.co/kWck8H/Screen_Shot_2018_02_19_at_9_31_33_PM.png" alt="Screen_Shot_2018_02_19_at_9_31_33_PM" border="0"></a><br />
 
 
 **partially accomplished**
