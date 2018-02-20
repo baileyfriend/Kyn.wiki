@@ -36,6 +36,7 @@ Our UX design, which was already partially established, would need pages added f
 # Progress Reflection
 ## Database
 The progress for the database was rocky. It seems that the learning curve for firebase was steep and caught many of us off guard. However, we did manage to get the Google-SignIn working in the end and authenticated several users. 
+<a href="https://ibb.co/fitBXc"><img src="https://preview.ibb.co/c8ZwyH/database.png" alt="database" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>how to upload pic</a><br />
 
 **partially accomplished**
 
@@ -46,6 +47,8 @@ Read more documentation and see if a database software is for you and then corre
 The progress for the front end development was fairly simple and straight forward. The front end development team had an easy time adding buttons and features for the application.
 
 <a href="https://ibb.co/ehfivx"><img src="https://image.ibb.co/kWck8H/Screen_Shot_2018_02_19_at_9_31_33_PM.png" alt="Screen_Shot_2018_02_19_at_9_31_33_PM" border="0"></a><br />
+
+<a href="https://ibb.co/kHgRyH"><img src="https://image.ibb.co/nL9qQx/android.png" alt="android" border="0"></a><br />
 
 
 **partially accomplished**
