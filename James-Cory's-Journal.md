@@ -52,4 +52,18 @@ Figuring out why Google User returns null IDToken
 
 Figuring out why Google User returns null IDToken
 
-**Total time 14.5 hours**
+**2/18/2018**
+
+**4pm-  - 5pm, 1 hour**
+
+Learning how to make a front end
+
+**5:45pm-  - 9:30pm, 3.75 hours**
+
+Group meeting, fixing Firebase Authorization and preparing to make sprint 1 deliverables
+
+**11pm-  - 12am, 1 hour**
+
+Making a presentation
+
+**Total time 20.25 hours**
