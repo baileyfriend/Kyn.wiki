@@ -3,7 +3,7 @@
 Our Group, Kyn, was tasked with developing an app that is the ultimate application for family communication and scheduling for CIS 467 - CS Capstone at Grand Valley Sate University (GVSU). 
 
 ## Product Description
-Kyn will house a shared calendar feature that will integrate the calendars of all of the associated family members and will generate notifications if the children are assigned to an event but there is no caretaker assigned to retrieve the child. We will provide an in house messaging application complete with a chatbot that will extract relevant information from messages to ease communication processes.
+Kyn will house a shared calendar feature that will integrate the calendars of all of the associated family members and will generate notifications if the children are assigned to an event but there is no caretaker assigned to retrieve the child. We will provide an in house messaging application complete with a chatbot that will extract relevant information from messages to ease communication processes. The app will also serve as an information center for parents, caretakers, and children alike. The app will also have an emergency notification system to notify caretakers when a child presses the button. 
 
 ## Developers
 Amanda Malaric (Back-end iOS/android)
