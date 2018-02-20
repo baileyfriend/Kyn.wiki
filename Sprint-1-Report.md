@@ -5,28 +5,87 @@ Our Group, Kyn, was tasked with developing an app that is the ultimate applicati
 In this report, we describe the intended progress, progress reflection, and problems encountered in Sprint 1 and the projected progress for Spring 2.
 # Intended Progress
 ## Database
+One of the main goals of Sprint 1 was to create a basic database to store our google logins and keep track of user credentials. This would be done using Firebase. 
+
 ## Front End
+The objective for the front end development was to get a log in screen for google login to work on both iOS and android phone simulations and on actual devices.
+
 ## Calendar interfacing
+After the front end and back end were developed and could communicate effectively, we would turn our focus to adding the attribute of a calendar. This calendar would show any events any family member had on a given day. Each family member could access the calendar but only parents and other allowed users could edit it.
+
 ## Multiple user scheduling
-## Notifications for items with no assigned caretaker
+As mentioned above in the calendar section, we would want the ability of multiple Kyn users to interface and schedule with the calendar. This would be done by giving said user a given permission status in order to edit, say a parent could edit but not a child of a certain age.
+
+## Notifications
+Pop up notifications would be given to the parents or caretaker when a calendar item has no assigned caretaker associated with the event.
+
 ## UX design
+Our UX design, which was already partially established, would need pages added for the calendar, messaging, and any other design decisions along the way. This acts as a TODO list if you will.
 ***
 
 # Progress Reflection
 ## Database
+The progress for the database was rocky. It seems that the learning curve for firebase was steep and caught many of us up. However, we did manage to get the Google-SignIn working in the end. 
+**partially accomplished**
+
+### Lesson Learned
+Read more documentation and see if a database software is for you and then correctly integrate if so.
+
 ## Front End
+The progress for the front end development was fairly simple and straight forward. The front end development team had an easy time adding buttons and features for the application.
+**partially accomplished**
+
+### Lesson Learned
+Start more tutorials on how to correctly use the front end tool.
+
 ## Calendar interfacing
+The Calendar interface was not added in this sprint. This is a key part and will be pushed back into the following weeks. There was a lot of time spent on working with firebase that held up this portion of the sprint.
+**not accomplished**
+
+### Lesson Learned
+Start sooner and address a problem faster (like with FireBase).
+
 ## Multiple user scheduling
-## Notifications for items with no assigned caretaker
+Again, because the calendar was not implemented, the scheduling calendar feature could not be added.
+**not accomplished**
+
+### Lesson Learned
+Again, start things sooner and troubleshoot better with FireBase.
+
+## Notifications
+Notifications were not added. The notifications were seen as least important in this sprint and there was not time to get to them.
+**not accomplished**
+
+### Lesson Learned
+Don't bite off more than you can chew.
+
 ## UX design
+JEFF HERE WITH NEW AND OLD DESIGNS
+check feasibility study to see how I added a picture.
+**accomplished**
+
+### Lesson Learned
+Always use software you know (like what was done here) to create UX designs.
+
 ***
 
 # Problems Encountered
+## FireBase
+FireBase was the most time consuming variable of this sprint. A functioning backend was needed, but not achieved. The issue with firebase was actually running it with the project. One group member managed to get this working and the other members are trying to see where they went wrong. This will be a process to find our "bug" so to speak.
+
+### Overcoming Problem
+This problem will be overcome by reading more about the workings of FireBase and collaborating with the group member that has database working. Another way to overcome the issue is to run "git diff" on his branch of code to ours to see any differences.
+
+## Flutter
+Flutter was needed for iOS development. Because only two people in the group had Xcode, the process of setting up and apple ID and getting Xcode downloaded took the longest. Each member struggled in their own way, but eventually everyone got their Flutter up and running.
+
+### Overcoming Problem
+To overcome the problem, Bailey and Amanda joined forced on multiple nights to get Flutter working and pushed the code to Git for the rest of the users.
 ***
 
 # Projected Progress
+Nothing in sprint 2 will have to be pushed back, because of the progress and close completion of the majority of sprint 1's objectives. 
 ***
 
 # Update of burn down chart
 ***
-
