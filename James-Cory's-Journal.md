@@ -66,4 +66,10 @@ Group meeting, fixing Firebase Authorization and preparing to make sprint 1 deli
 
 Making a presentation
 
-**Total time 20.25 hours**
+**12/21/2018**
+
+**6:45pm:9:00pm 2.25 hours**
+
+Meeting with bailey, beginning on working google api to import google calendar.
+
+**Total time 22.5 hours**
