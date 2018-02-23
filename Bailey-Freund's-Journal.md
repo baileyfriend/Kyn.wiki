@@ -26,5 +26,7 @@ Fixed issue where computer wouldn't recognize phone. Watched a tutorial on how t
 Worked with Amanda to get app running on iOS. Reviewed and accepted Amanda's PR. Coordinated with team to make sure tasks were assigned and appropriate. Continued working on getting firebase auth to work with the google sign in.
 ### 2/19/18 (4 hours)
 Worked with team on getting everything working. Code from Jeff works an integrates Flutter with Firebase. Working through issue why code doesn't deploy properly from Mac. Edited the sprint 1 report. Fixed deploy from my Mac and deployed app to my phone successfully.
+### 2/21/18 (3.5 hours)
+Created new 'users' table in firebase. Added logic to put new users into user table. Added logic to get list of family members and populate a listview in the 'Family' page of the app.
 
-### Total time: 23.66 Hours
+### Total time: 27.16 Hours
