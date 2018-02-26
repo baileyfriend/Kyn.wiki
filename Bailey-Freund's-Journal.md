@@ -28,5 +28,7 @@ Worked with Amanda to get app running on iOS. Reviewed and accepted Amanda's PR.
 Worked with team on getting everything working. Code from Jeff works an integrates Flutter with Firebase. Working through issue why code doesn't deploy properly from Mac. Edited the sprint 1 report. Fixed deploy from my Mac and deployed app to my phone successfully.
 ### 2/21/18 (3.5 hours)
 Created new 'users' table in firebase. Added logic to put new users into user table. Added logic to get list of family members and populate a listview in the 'Family' page of the app.
+### 2/26/18 (.5 hours)
+Started add user function in app.
 
-### Total time: 27.16 Hours
+### Total time: 27.66 Hours
