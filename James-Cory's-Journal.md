@@ -73,6 +73,9 @@ Making a presentation
 Meeting with bailey, beginning on working google api to import google calendar.
 
 **3/14/2018**
-Google Calendar stuff, will post more later
 
-**Total time 22.5 hours**
+**5:30-7:00- 1.5 hours**
+
+Attempted to research on how to physically add the Google Calendar to the page, I have created some threads on various coding locations to see if I can reach some knowledgeable individuals. Will continue to periodically check these locations to see if an answer is found.
+
+**Total time 24 hours**
