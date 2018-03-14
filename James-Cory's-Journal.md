@@ -72,4 +72,7 @@ Making a presentation
 
 Meeting with bailey, beginning on working google api to import google calendar.
 
+**3/14/2018**
+Google Calendar stuff, will post more later
+
 **Total time 22.5 hours**
