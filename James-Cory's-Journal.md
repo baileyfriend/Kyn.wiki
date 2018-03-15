@@ -78,4 +78,10 @@ Meeting with bailey, beginning on working google api to import google calendar.
 
 Attempted to research on how to physically add the Google Calendar to the page, I have created some threads on various coding locations to see if I can reach some knowledgeable individuals. Will continue to periodically check these locations to see if an answer is found.
 
-**Total time 24 hours**
+**3/15/2018**
+
+**9-10:15- 1.25 hours**
+
+Checked the various coding locations and answered questions/clarified the problem for the individuals who have commented on the threads. Then tried to reverse engineer a solution to the calendar problem from Java code provided in the Google Calendar API to no avail.
+
+**Total time 25.25 hours**
