@@ -94,4 +94,4 @@ Re-basing the sprint, pushing back the calendar in favor of trying to implement 
 5:00 pm- Created a database entry called discipline that contains a sub-collection called child that contains the field for rules
 5-6pm working on figuring out the call to the document in the sub-collection inside the original collection as opposed to the document inside the external collection, More research is required on this.
 
-**Total time 25.25 hours**
+**Total time 28.25 hours**
