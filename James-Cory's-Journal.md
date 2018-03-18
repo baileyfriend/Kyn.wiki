@@ -84,4 +84,10 @@ Attempted to research on how to physically add the Google Calendar to the page, 
 
 Checked the various coding locations and answered questions/clarified the problem for the individuals who have commented on the threads. Then tried to reverse engineer a solution to the calendar problem from Java code provided in the Google Calendar API to no avail.
 
+**3/18/2018**
+
+**3:00-???? hours**
+
+Re-basing the sprint, pushing back the calendar in favor of trying to implement alternate functionality. Currently working on the disciplinary wall functionality which will show parental users rules that have been set for each of the children they are responsible for and a child viewing this page will only see the rules that pertain to them. This is a challenge in multiple parts, 1) create the database entry to hold this information, 2) based on family roles and family members figure out what is going to be displayed for the user. 3) Actually display the information in an aesthetically pleasing way.
+
 **Total time 25.25 hours**
