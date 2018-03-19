@@ -16,42 +16,58 @@ Jeffery Kawaski (Front-end iOS/android)
 In this report, we describe the intended progress, progress reflection, and problems encountered in Sprint 2 and the projected progress for Spring 3.
 # Intended Progress
 ## Calendar Interface
-
+After the front end and back end were developed and could communicate effectively, we would turn our focus to adding the attribute of a calendar. This calendar would show any events any family member had on a given day. Each family member could access the calendar but only parents and other allowed users could edit it.
 
 ## Multiple User Scheduling
-
+As mentioned above in the calendar section, we would want the ability of multiple Kyn users to interface and schedule with the calendar. This would be done by giving said user a given permission status in order to edit, say a parent could edit but not a child of a certain age.
 
 ## Notifications
-
+Pop up notifications would be given to the parents or caretaker when a calendar item has no assigned caretaker associated with the event.
 
 ## Messaging Interface
-
+We wanted to get a simple messaging interface between the family members.
 
 ## UX Design
-
+Our UX design, which was already partially established, would need pages added for the calendar, messaging, and any other design decisions along the way. This acts as a TODO list if you will.
 ***
 
 # Progress Reflection
 
 ## Calendar Interface
+The Calendar interface was not added in this sprint. This is a key part and will be pushed back into the following weeks. There was a lot of time spent on working with firebase that held up this portion of the sprint.
+We have no way of seeing how to call functions in the API because they are not available and thus no way to display the physical calendar.
 
+**not accomplished**
+### Lesson Learned
+Looked this up before implementation. The assumption was that google calendar would have a viable google dart integration, someone at google dropped the ball.
 
 ## Multiple User Scheduling
+Again, because the calendar was not implemented, the scheduling calendar feature could not be added.
 
+**not accomplished**
 
 ## Notifications
+Notifications were not added. The notifications were seen as least important in this sprint and there was not time to get to them.
 
+**not accomplished**
 
 ## Messaging Interface
 
 
 ## UX Design
+**accomplished**
 
+<a href="https://ibb.co/g1UQ2x"><img src="https://image.ibb.co/iT6ipc/signingin.png" alt="signingin" border="0"></a>
+<a href="https://ibb.co/j6uEvH"><img src="https://image.ibb.co/gG93pc/family.png" alt="family" border="0"></a>
+<a href="https://ibb.co/fWPshx"><img src="https://image.ibb.co/cJVnFH/home.png" alt="home" border="0"></a>
+<a href="https://ibb.co/cggG9c"><img src="https://image.ibb.co/fHjEvH/questions.png" alt="questions" border="0"></a>
+<a href="https://ibb.co/f25b9c"><img src="https://image.ibb.co/etdw9c/signedout.png" alt="signedout" border="0"></a>
+<a href="https://ibb.co/gxsdNx"><img src="https://image.ibb.co/mDD7FH/signedin.png" alt="signedin" border="0"></a>
 ***
 
 # Problems Encountered
 ## Calendar Interface
-
+We have no way of seeing how to call functions in the API because they are not available and thus no way to display the physical calendar. James worked heavily on this problem only to come to multiple dead ends and even posted on stack overflow question, which has remained unanswered. 
 
 ## Multiple User Scheduling
 
@@ -61,8 +77,6 @@ In this report, we describe the intended progress, progress reflection, and prob
 
 ## Messaging Interface
 
-
-## UX Design
 
 ***
 
