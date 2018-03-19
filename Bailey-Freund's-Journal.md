@@ -30,5 +30,8 @@ Worked with team on getting everything working. Code from Jeff works an integrat
 Created new 'users' table in firebase. Added logic to put new users into user table. Added logic to get list of family members and populate a listview in the 'Family' page of the app.
 ### 2/26/18 (.5 hours)
 Started add user function in app.
+### 3/18/18 (2 hours)
+Worked on putting together the front end for the add new user to family functionality. Came across several issues, currently troubleshooting these.
+### 3/19/18 ( hours)
 
-### Total time: 27.66 Hours
+### Total time: 29.66 Hours
