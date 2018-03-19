@@ -94,4 +94,11 @@ Re-basing the sprint, pushing back the calendar in favor of trying to implement 
 5:00 pm- Created a database entry called discipline that contains a sub-collection called child that contains the field for rules
 5-6pm working on figuring out the call to the document in the sub-collection inside the original collection as opposed to the document inside the external collection, More research is required on this.
 
+
+**3/19/2018**
+
+**4:00- ?? hours**
+
+Examining the database structure and looking at information about database structure to ensure that our database is laid out in a way that is both functional and efficient.
+
 **Total time 28.25 hours**
