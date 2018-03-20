@@ -89,13 +89,7 @@ This screen allows the user to choose from a variety of possibly emails (here on
 
 # Problems Encountered
 ## Calendar Interface
-We have no way of seeing how to call functions in the API because they are not available and thus no way to display the physical calendar. James worked heavily on this problem only to come to multiple dead ends and even posted on stack overflow question, which has remained unanswered. 
-
-## Multiple User Scheduling
-
-
-## Notifications
-
+We have no way of seeing how to call functions in the API because they are not available and thus no way to display the physical calendar. James worked heavily on this problem only to come to multiple dead ends and even posted on stack overflow question, which has remained unanswered. This calendar issue cascaded to cause other objectives (multiple user scheduling and notifications) to not be completed.
 
 ## Messaging Interface
 
@@ -103,7 +97,7 @@ We have no way of seeing how to call functions in the API because they are not a
 ***
 
 # Projected Progress
-
+Calendar and its accompanying notifications will need to be pushed back to sprint 3. 
 ***
 
 # Update of Burn Down Chart
