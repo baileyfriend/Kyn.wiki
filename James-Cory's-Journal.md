@@ -97,8 +97,9 @@ Re-basing the sprint, pushing back the calendar in favor of trying to implement 
 
 **3/19/2018**
 
-**4:00- ?? hours**
+**4:00- 9:45 5.75 hours**
 
 Examining the database structure and looking at information about database structure to ensure that our database is laid out in a way that is both functional and efficient.
+Meeting to merge code to meet sprint 2, discuss our documentation.
 
-**Total time 28.25 hours**
+**Total time 35.00 hours**
