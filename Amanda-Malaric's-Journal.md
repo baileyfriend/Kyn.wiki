@@ -37,4 +37,31 @@ Add to the sprint wiki. Get our deliverables on the page and start adding an int
 ### 02/19/2018 (4 hours)
 Meeting in MAK room 101 for sprint 1 deliverables. Finishing up sprint 1 documentation as well.
 
+### 02/21/2018 (3 hours)
+Meeting downtown (Bailey and James met downtown somewhere separately) working on iOS integration.
+
+### 02/22/2018 (3 hours)
+iOS integration and conversation in slack channel. 
+
+### 02/26/2018 (2 hours)
+iOS integration and conversation in slack channel. 
+
+### 02/26/2018 (1 hours)
+read and understand what bailey posted on slack.
+
+### 03/01/2018 (1 hours)
+read and understand what bailey posted on slack.
+
+### 03/11/2018 (1 hours)
+Check on GitHub issues and then confront any problems on slack.
+
+### 03/13/2018 (1 hours)
+Slowly giving up on iOS integration and will start shifting gears to other issues.
+
+### 03/15/2018 (1 hours)
+Last attempt at iOS integration before consulting group.
+
+### 03/19/2018 (4 hours)
+Meeting together.
+
 # Total: 21 Hours and 50 Minutes
