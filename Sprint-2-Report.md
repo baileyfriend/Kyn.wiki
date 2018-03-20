@@ -63,6 +63,7 @@ Notifications were not added. The notifications were seen as least important in 
 <a href="https://ibb.co/cggG9c"><img src="https://image.ibb.co/fHjEvH/questions.png" alt="questions" border="0"></a>
 <a href="https://ibb.co/f25b9c"><img src="https://image.ibb.co/etdw9c/signedout.png" alt="signedout" border="0"></a>
 <a href="https://ibb.co/gxsdNx"><img src="https://image.ibb.co/mDD7FH/signedin.png" alt="signedin" border="0"></a>
+<a href="https://ibb.co/d4BcFH"><img src="https://image.ibb.co/bG98Nx/rule.png" alt="rule" border="0"></a>
 ***
 
 # Other Progress
