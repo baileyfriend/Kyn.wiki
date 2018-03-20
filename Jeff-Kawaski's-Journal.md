@@ -24,5 +24,11 @@ Frustrated with my progress on authentication my login, I cloned James' copy of 
 (4 hr.) With Google Sign-In functioning, I began to develop an interface allowing the user to Sign-In & Sign-out of Google and Firebase accounts. Eventually was able to create "verify user is logged in" function that allowed for transitioning to a new page within the app. Began to install/update Flutter & Android Studio to laptop.
 (3 hr.) Met with the group. Pushed current version of code, so all members in the group were able to have code capable of successfully authenticating Google emails-- this took a bit of time due to issues regarding local files on everyone's system. Continued updates to Android Studio on laptop-- now successfully installed.
 (6 hr.) Completely revamped interface and authentication code in hopes of making future development much easier. Interface is now much cleaner. Also an interactive main screen was created allowing for page transition between seven subcategories.
+### 3/16/18 (1 hr.)
+Research potential options for "The Hub" chat room.
+### 3/19/18 (7 hr.)
+Slow learning curve. Create real-time database chatroom accessible by anonymous users only (no Google authentication). Chatroom is capable of handling text and images.
+### 3/20/18 (4 hr.)
+Make additions to Sprint 2 report. Research converting to Cloud Firestore database for chatroom.
 ***
-### Total Time: 32 hr.
+### Total Time: 44 hr.
