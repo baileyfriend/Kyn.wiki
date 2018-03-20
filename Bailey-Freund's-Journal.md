@@ -32,6 +32,7 @@ Created new 'users' table in firebase. Added logic to put new users into user ta
 Started add user function in app.
 ### 3/18/18 (2 hours)
 Worked on putting together the front end for the add new user to family functionality. Came across several issues, currently troubleshooting these.
-### 3/19/18 ( hours)
+### 3/19/18 (6 hours)
+Worked on adding a user to a family. Created a new class for storing user data in app. Currently working on getting this to work as expected. Worked with group on sprint 2 deliverables.
 
-### Total time: 29.66 Hours
+### Total time: 35.66 Hours
