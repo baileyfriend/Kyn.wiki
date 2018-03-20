@@ -61,7 +61,7 @@ Slowly giving up on iOS integration and will start shifting gears to other issue
 ### 03/15/2018 (1 hours)
 Last attempt at iOS integration before consulting group.
 
-### 03/19/2018 (4 hours)
+### 03/19/2018 (5 hours)
 Meeting together.
 
-# Total: 34 Hours and 5 Minutes
+# Total: 35 Hours and 5 Minutes
