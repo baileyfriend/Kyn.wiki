@@ -13,7 +13,7 @@ James Cory (Front-end iOS/android)
 Jeffery Kawaski (Front-end iOS/android)
 
 
-In this report, we describe the intended progress, progress reflection, and problems encountered in Sprint 2 and the projected progress for Spring 3.
+In this report, we describe the intended progress, progress reflection, and problems encountered in Sprint 2 and the projected progress for Sprint 3.
 # Intended Progress
 ## Calendar Interface
 After the front end and back end were developed and could communicate effectively, we would turn our focus to adding the attribute of a calendar. This calendar would show any events any family member had on a given day. Each family member could access the calendar but only parents and other allowed users could edit it.
