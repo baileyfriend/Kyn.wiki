@@ -107,6 +107,6 @@ Calendar and its accompanying notifications will need to be pushed back to sprin
 ***
 
 # Update of Burn Down Chart
-<a href="https://ibb.co/funVax"><img src="https://preview.ibb.co/gZ61hc/Screen_Shot_2018_02_19_at_9_43_59_PM.png" alt="Screen_Shot_2018_02_19_at_9_43_59_PM" border="0"></a>
+<a href="https://ibb.co/hWJShx"><img src="https://preview.ibb.co/evFUvH/Screen_Shot_2018_03_19_at_9_04_39_PM.png" alt="Screen_Shot_2018_03_19_at_9_04_39_PM" border="0"></a>
 
 ***
