@@ -65,6 +65,28 @@ Notifications were not added. The notifications were seen as least important in 
 <a href="https://ibb.co/gxsdNx"><img src="https://image.ibb.co/mDD7FH/signedin.png" alt="signedin" border="0"></a>
 ***
 
+# Other Progress
+## Welcome Screen
+We implemeted a simple welcome screen as shown below.
+
+<a href="https://ibb.co/gxsdNx"><img src="https://image.ibb.co/mDD7FH/signedin.png" alt="signedin" border="0"></a>
+
+## Q&A
+We added a question and answer screen so that users can ask and answer questions, forum style.
+
+<a href="https://ibb.co/cggG9c"><img src="https://image.ibb.co/fHjEvH/questions.png" alt="questions" border="0"></a>
+
+## Family Section
+This section will show your family members so that eventually you can add or delete at your choosing.
+
+<a href="https://ibb.co/j6uEvH"><img src="https://image.ibb.co/gG93pc/family.png" alt="family" border="0"></a>
+
+## Choose Account
+This screen allows the user to choose from a variety of possibly emails (here only one is shown).
+
+<a href="https://ibb.co/g1UQ2x"><img src="https://image.ibb.co/iT6ipc/signingin.png" alt="signingin" border="0"></a>
+***
+
 # Problems Encountered
 ## Calendar Interface
 We have no way of seeing how to call functions in the API because they are not available and thus no way to display the physical calendar. James worked heavily on this problem only to come to multiple dead ends and even posted on stack overflow question, which has remained unanswered. 
