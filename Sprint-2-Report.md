@@ -28,7 +28,7 @@ Pop up notifications would be given to the parents or caretaker when a calendar 
 We wanted to get a simple messaging interface between the family members.
 
 ## UX Design
-Our UX design, which was already partially established, would need pages added for the calendar, messaging, and any other design decisions along the way. This acts as a TODO list if you will.
+Our UX design, which was already partially established. The previous design was updated and is now more user friendly.
 ***
 
 # Progress Reflection
