@@ -4,7 +4,7 @@
 Our Group, Kyn, was tasked with developing an app that is the ultimate application for family communication and scheduling for CIS 467 - CS Capstone at Grand Valley Sate University (GVSU). 
 
 ## Product Description
-Kyn will house a shared calendar feature that will integrate the calendars of all of the associated family members and will generate notifications if the children are assigned to an event but there is no caretaker assigned to retrieve the child. We will provide an in house messaging application complete with a chatbot that will extract relevant information from messages to ease communication processes. The app will also serve as an information center for parents, caretakers, and children alike. The app will also have an emergency notification system to notify caretakers when a child presses the button. 
+Kyn will house a shared calendar feature that will integrate the calendars of all of the associated family members and will generate notifications if the children are assigned to an event but there is no caretaker assigned to retrieve the child. We will provide an in-house messaging application complete with a chatbot that will extract relevant information from messages to ease communication processes. The app will also serve as an information center for parents, caretakers, and children alike. The app will also have an emergency notification system to notify caretakers when a child presses the button. 
 
 ## Developers
 Amanda Malaric (Back-end iOS/android)
@@ -53,6 +53,11 @@ Notifications were not added. The notifications were seen as least important in 
 
 ## Messaging Interface
 
+A simple messaging interface was created allowing for all signed-in users to have access to a public chatroom. The chatroom is integrated with a real-time database and can support the logging and exchange of conversation through text and images.
+
+**accomplished**
+
+
 
 ## UX Design
 **accomplished**
@@ -64,11 +69,13 @@ Notifications were not added. The notifications were seen as least important in 
 <a href="https://ibb.co/f25b9c"><img src="https://image.ibb.co/etdw9c/signedout.png" alt="signedout" border="0"></a>
 <a href="https://ibb.co/gxsdNx"><img src="https://image.ibb.co/mDD7FH/signedin.png" alt="signedin" border="0"></a>
 <a href="https://ibb.co/d4BcFH"><img src="https://image.ibb.co/bG98Nx/rule.png" alt="rule" border="0"></a>
+<a href="https://ibb.co/d04W9c"><img src="https://image.ibb.co/cyMpvH/chatroom_Screenshot.jpg" alt="chatroom_Screenshot" border="0"></a>
+
 ***
 
 # Other Progress
 ## Welcome Screen
-We implemeted a simple welcome screen as shown below.
+We implemented a simple welcome screen as shown below.
 
 <a href="https://ibb.co/gxsdNx"><img src="https://image.ibb.co/mDD7FH/signedin.png" alt="signedin" border="0"></a>
 
@@ -98,7 +105,7 @@ The rules page allows parents to add rules for the kids to follow.
 We have no way of seeing how to call functions in the API because they are not available and thus no way to display the physical calendar. James worked heavily on this problem only to come to multiple dead ends and even posted on stack overflow question, which has remained unanswered. This calendar issue cascaded to cause other objectives (multiple user scheduling and notifications) to not be completed.
 
 ## Messaging Interface
-
+Although a messaging interface has been created, the overall functionality is far from desired. Opposed to the intended Cloud Firestore implementation, the messaging interface was developed with a real-time database due to greater availability of aiding resources regarding real-time database development. Moving forward, the interface may be transitioned to the anticipated Cloud Firestone database. An additional issue encountered includes Firebase user authentication; as of now, the chatroom is access anonymously by users.
 
 ***
 
