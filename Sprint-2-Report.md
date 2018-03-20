@@ -85,6 +85,11 @@ This section will show your family members so that eventually you can add or del
 This screen allows the user to choose from a variety of possibly emails (here only one is shown).
 
 <a href="https://ibb.co/g1UQ2x"><img src="https://image.ibb.co/iT6ipc/signingin.png" alt="signingin" border="0"></a>
+
+## Rules Page
+The rules page allows parents to add rules for the kids to follow.
+
+<a href="https://ibb.co/d4BcFH"><img src="https://image.ibb.co/bG98Nx/rule.png" alt="rule" border="0"></a>
 ***
 
 # Problems Encountered
