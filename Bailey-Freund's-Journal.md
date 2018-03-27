@@ -34,5 +34,7 @@ Started add user function in app.
 Worked on putting together the front end for the add new user to family functionality. Came across several issues, currently troubleshooting these.
 ### 3/19/18 (6 hours)
 Worked on adding a user to a family. Created a new class for storing user data in app. Currently working on getting this to work as expected. Worked with group on sprint 2 deliverables.
+### 3/27/18 (3 hours)
+Worked with Amanda and James to reconfigure the database schema, re-prioritize existing tasks, and began reworking the 'add user to family' flow to match the new database schema. 
 
-### Total time: 35.66 Hours
+### Total time: 38.66 Hours
