@@ -102,4 +102,10 @@ Re-basing the sprint, pushing back the calendar in favor of trying to implement 
 Examining the database structure and looking at information about database structure to ensure that our database is laid out in a way that is both functional and efficient.
 Meeting to merge code to meet sprint 2, discuss our documentation.
 
+**3/26/2018**
+
+**6:00- 9:00 3.00 hours**
+
+Re-design the database, to better store information.
+
 **Total time 35.00 hours**
