@@ -108,4 +108,4 @@ Meeting to merge code to meet sprint 2, discuss our documentation.
 
 Re-design the database, to better store information.
 
-**Total time 35.00 hours**
+**Total time 38.00 hours**
