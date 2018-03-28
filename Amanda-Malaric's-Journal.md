@@ -64,7 +64,10 @@ Last attempt at iOS integration before consulting group.
 ### 03/19/2018 (5 hours)
 Meeting together.
 
-### 03/19/2018 (2 hours)
+### 03/26/2018 (3 hours)
 Meeting together working on restructuring the database and adding users to family.
 
-# Total: 37 Hours and 5 Minutes
+### 03/28/2018 (3 hours)
+Meeting together and working on adding family member and resource options.
+
+# Total: 41 Hours and 5 Minutes
