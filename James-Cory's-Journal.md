@@ -108,4 +108,10 @@ Meeting to merge code to meet sprint 2, discuss our documentation.
 
 Re-design the database, to better store information.
 
-**Total time 38.00 hours**
+**3/28/2018**
+
+**6:00- 9:00 3.00 hours**
+
+Using the redesigned database to dynamically add information to the database, trying to implement a floating action button to add a rule to the rules page
+
+**Total time 41.00 hours**
