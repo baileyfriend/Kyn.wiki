@@ -39,4 +39,4 @@ Worked with Amanda and James to reconfigure the database schema, re-prioritize e
 ### 3/28/18 (3.5 hours)
 Worked with Amanda and James to get add user to family working. Rehauled the flow to get user added to family. Finished task.
 
-### Total time: 38.66 Hours
+### Total time: 42.16 Hours
