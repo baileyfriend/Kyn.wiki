@@ -38,5 +38,8 @@ Worked on adding a user to a family. Created a new class for storing user data i
 Worked with Amanda and James to reconfigure the database schema, re-prioritize existing tasks, and began reworking the 'add user to family' flow to match the new database schema. 
 ### 3/28/18 (3.5 hours)
 Worked with Amanda and James to get add user to family working. Rehauled the flow to get user added to family. Finished task.
+### 4/4/18 (3 hours)
+Worked with Amanda and James to get all working branches merged into master. Tested all changes in app.
 
-### Total time: 42.16 Hours
+
+### Total time: 45.16 Hours
