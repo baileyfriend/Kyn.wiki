@@ -70,4 +70,13 @@ Meeting together working on restructuring the database and adding users to famil
 ### 03/28/2018 (3 hours)
 Meeting together and working on adding family member and resource options.
 
-# Total: 41 Hours and 5 Minutes
+### 04/04/2018 (3 hours)
+Meeting together in lab.
+
+### 04/08/2018 (3 hours)
+Meeting together in lab.
+
+### 04/09/2018 (3 hours)
+Meeting together in lab.
+
+# Total: 50 Hours and 5 Minutes
