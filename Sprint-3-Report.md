@@ -68,6 +68,6 @@ Finishing up the Pictures Page
 ***
 
 # Update of Burn Down Chart
-
+<a href="https://ibb.co/hdhQnH"><img src="https://preview.ibb.co/f57rSH/Capture.png" alt="Capture" border="0"></a>
 
 ***
