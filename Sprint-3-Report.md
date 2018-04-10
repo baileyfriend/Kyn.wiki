@@ -1,4 +1,4 @@
-# Sprint 2
+# Sprint 3
 # Introduction 
 ***
 Our Group, Kyn, was tasked with developing an app that is the ultimate application for family communication and scheduling for CIS 467 - CS Capstone at Grand Valley Sate University (GVSU). 
@@ -35,11 +35,16 @@ The picture icon shows all stored family photos.
 # Progress Reflection
 ## Re-Format Database
 We now have a simple database that contains a family. In the family, there is a head of household. The head of household has a name and a family password. The family also has family members. The family members have a name.
+**accomplished**
 
 ## Add User to Family
 The user can now be added to a family, given the head of household email and the family password.
+**accomplished**
+<a href="https://ibb.co/dz1bSH"><img src="https://preview.ibb.co/kRXSZx/Screenshot_20180409_205136.png" alt="Screenshot_20180409_205136" border="0"></a>
+<a href="https://ibb.co/g58jEx"><img src="https://preview.ibb.co/it9D7H/Screenshot_20180409_205129.png" alt="Screenshot_20180409_205129" border="0"></a>
 
 ## Rules Section and Cloud Database for Rules 
+<a href="https://ibb.co/d4BcFH"><img src="https://image.ibb.co/bG98Nx/rule.png" alt="rule" border="0"></a>
 
 
 ## Resource Section
@@ -59,10 +64,10 @@ Reformatting the code so that we used cloud firebase and not the realtime databa
 ***
 
 # Projected Progress
-
+Finishing up the Pictures Page
 ***
 
 # Update of Burn Down Chart
-<a href="https://ibb.co/hWJShx"><img src="https://preview.ibb.co/evFUvH/Screen_Shot_2018_03_19_at_9_04_39_PM.png" alt="Screen_Shot_2018_03_19_at_9_04_39_PM" border="0"></a>
+
 
 ***
