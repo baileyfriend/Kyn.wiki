@@ -40,6 +40,9 @@ Worked with Amanda and James to reconfigure the database schema, re-prioritize e
 Worked with Amanda and James to get add user to family working. Rehauled the flow to get user added to family. Finished task.
 ### 4/4/18 (3 hours)
 Worked with Amanda and James to get all working branches merged into master. Tested all changes in app.
+### 4/9/18 (4 hours)
+Worked with team to get add user integrated with their features. Added session class data and logic.
+### 4/10/18 (1.5 hours)
+Visually changed the family page.
 
-
-### Total time: 45.16 Hours
+### Total time: 50.66 Hours
