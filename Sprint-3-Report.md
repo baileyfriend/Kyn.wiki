@@ -48,10 +48,10 @@ The user can now be added to a family, given the head of household email and the
 
 
 ## Resource Section
-
+The resource page was a part of the project that we did not have enough time to finish. That being said, the rules section and the resource section have the same functionality.
 
 ## Store Family Photos
-
+This was a challenge, and we ran out of time.
 
 ***
 
@@ -65,6 +65,7 @@ Reformatting the code so that we used cloud firebase and not the realtime databa
 
 # Projected Progress
 Finishing up the Pictures Page
+Finishing up Resource Page
 ***
 
 # Update of Burn Down Chart
