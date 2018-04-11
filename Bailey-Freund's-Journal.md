@@ -42,7 +42,7 @@ Worked with Amanda and James to get add user to family working. Rehauled the flo
 Worked with Amanda and James to get all working branches merged into master. Tested all changes in app.
 ### 4/9/18 (4 hours)
 Worked with team to get add user integrated with their features. Added session class data and logic.
-### 4/10/18 (1.5 hours)
-Visually changed the family page.
+### 4/10/18 (2.5 hours)
+Visually changed the family page. Worked with team to remove blockers.
 
-### Total time: 50.66 Hours
+### Total time: 51.66 Hours
