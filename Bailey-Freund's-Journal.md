@@ -44,5 +44,7 @@ Worked with Amanda and James to get all working branches merged into master. Tes
 Worked with team to get add user integrated with their features. Added session class data and logic.
 ### 4/10/18 (2.5 hours)
 Visually changed the family page. Worked with team to remove blockers.
+### 4/11/48 (2.5 hours)
+Worked with James to remove blockers and troubleshoot some errors. Also reworked front end of family page a bit so that the auto-close keyboard error doesn't happen anymore.
 
-### Total time: 51.66 Hours
+### Total time: 54.16 Hours
