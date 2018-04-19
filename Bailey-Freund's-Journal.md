@@ -46,5 +46,7 @@ Worked with team to get add user integrated with their features. Added session c
 Visually changed the family page. Worked with team to remove blockers.
 ### 4/11/48 (2.5 hours)
 Worked with James to remove blockers and troubleshoot some errors. Also reworked front end of family page a bit so that the auto-close keyboard error doesn't happen anymore.
+### 4/18/18 (4.5 hours)
+Got the resources and rules pages working correctly. Changed how the users table is set up. Got the questions part of the questions page working.
 
-### Total time: 54.16 Hours
+### Total time: 58.66 Hours
