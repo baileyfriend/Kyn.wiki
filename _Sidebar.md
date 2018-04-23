@@ -15,3 +15,4 @@ Deliverables
 - [[Sprint 3 Report]]
 - [[Sprint 3 Presentation]]
 - [[Kyn Poster]]
+- [[Kyn Lightning Talk Slides]]
