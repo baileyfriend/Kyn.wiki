@@ -30,5 +30,20 @@ Research potential options for "The Hub" chat room.
 Slow learning curve. Create real-time database chatroom accessible by anonymous users only (no Google authentication). Chatroom is capable of handling text and images.
 ### 3/20/18 (4 hr.)
 Make additions to Sprint 2 report. Research converting to Cloud Firestore database for chatroom.
+### break
+### 3/26/18 (1 hr.)
+Look into issues regarding merge conflict.
+### 4/2/18 (4 hr.)
+Settle merge conflict. Make effort to convert real-time database to Cloud Firestore for The Hub. Not much success.
+### 4/4/18 (3 hr.)
+Continued to work on Cloud Firestore update to The Hub. Showing improvement.
+### 4/8/18 (2 hr.)
+Meet with James and Amanda to continue to work on The Hub, and view overall progress as group.
+### 4/9/18 (2 hr.)
+Quickly met with rest of group to discuss crucial progress needed to be completed. Began to work on The Hub to start night.
+### 4/10/18 (9 hr.)
+Work on project throughout night. The Hub is now fully functional on Firestore, and has appealing interface. Was not able to integrate family-specific chat due to bug in other areas of code. Gained strong ground on Photos branch-- for some reason not able to gain access to image URLs but can print URL to terminal.
+### 4/24/18 (8 hr.)
+Bailey's modification to "head of household" calls allowed me to eventually bypass some roadblocks experienced earlier in development. The Hub is now fully family-specific, and so is Photos branch. Photos branch also now capable of uploading images from within Photos page. Image URLs are now accessible. Modified to "large scrolling pictures" format in contrast to small grid format. Worked on report.
 ***
-### Total Time: 44 hr.
+### Total Time: 73 hr.
