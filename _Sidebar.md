@@ -17,3 +17,4 @@ Deliverables
 - [[Kyn Poster]]
 - [[Kyn Final Report]]
 - [[Kyn Lightning Talk Slides]]
+- [[App video]]
